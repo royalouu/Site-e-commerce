@@ -1,11 +1,11 @@
 <?php
 session_start();
 
-// Paramètres de connexion à la BDD (à adapter)
-$host = 'localhost';
-$dbname = 'cvgmfvga_site_e_commerce';
-$user = 'cvgmfvga_commerce';
-$pass = 'Sio2LesGoat';
+// Connexion à la base de données via MySQLi
+$host = "sql204.infinityfree.com";     
+$user = "if0_39634442";      
+$password = "2OOvQ0aED4";      
+$database = "if0_39634442_ecommerce"; // Remplace XXX par le vrai suffixe de ta base
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $user, $pass, [

@@ -6,7 +6,8 @@ if (isset($_SESSION['email'])) {
     $email = $_SESSION['email']; // Récupérer l'email de l'utilisateur connecté
 
     // Connexion à la base de données
-    $connexion = mysqli_connect("localhost", "cvgmfvga_commerce", "Sio2LesGoat", "cvgmfvga_site_e_commerce");
+    $connexion = mysqli_connect("sql204.infinityfree.com", "if0_39634442", "2OOvQ0aED4", "if0_39634442_ecommerce");
+
 
     // Vérifier la connexion
     if (!$connexion) {

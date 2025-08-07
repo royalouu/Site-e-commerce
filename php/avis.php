@@ -5,15 +5,18 @@ if (!isset($_SESSION['email'])) {
     exit();
 }
 
-$host = "localhost";
-$user = "cvgmfvga_commerce";
-$password = "Sio2LesGoat";
-$database = "cvgmfvga_site_e_commerce";
+// Connexion à la base de données via MySQLi
+$host = "sql204.infinityfree.com";     
+$user = "if0_39634442";      
+$password = "2OOvQ0aED4";      
+$database = "if0_39634442_ecommerce"; // Remplace XXX par le vrai suffixe de ta base
 
-$conn = mysqli_connect($host, $user, $password, $database);
-if (!$conn) {
-    die("Erreur connexion DB : " . mysqli_connect_error());
+$connection = mysqli_connect($host, $user, $password, $database);
+
+if (!$connection) {
+    die("Erreur de connexion à la base de données : " . mysqli_connect_error());
 }
+
 mysqli_set_charset($conn, "utf8mb4");
 
 if (!isset($_GET['id'])) {

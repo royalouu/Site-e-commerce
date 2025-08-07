@@ -3,17 +3,17 @@ session_start();
 $debugMode = true;
 
 // Connexion à la base de données via MySQLi
-$host = "localhost"; // Remplace par ton hôte MySQL
-$user = "cvgmfvga_commerce";      // Remplace par ton nom d'utilisateur MySQL
-$password = "Sio2LesGoat";      // Remplace par ton mot de passe MySQL
-$database = "cvgmfvga_site_e_commerce"; // Remplace par le nom de ta base de données
+$host = "sql204.infinityfree.com";     
+$user = "if0_39634442";      
+$password = "2OOvQ0aED4";      
+$database = "if0_39634442_ecommerce"; // Remplace XXX par le vrai suffixe de ta base
 
 $connection = mysqli_connect($host, $user, $password, $database);
 
-// Vérifier la connexion
 if (!$connection) {
-    die("Échec de la connexion à la base de données : " . mysqli_connect_error());
+    die("Erreur de connexion à la base de données : " . mysqli_connect_error());
 }
+
 
 // Forcer l'encodage UTF-8
 mysqli_set_charset($connection, "utf8mb4");

@@ -1,11 +1,12 @@
 <?php
-// Connexion à la base de données
-$host = "localhost"; 
-$user = "cvgmfvga_commerce"; 
-$password = "Sio2LesGoat"; 
-$database = "cvgmfvga_site_e_commerce"; 
+// Connexion à la base de données via MySQLi
+$host = "sql204.infinityfree.com";     
+$user = "if0_39634442";      
+$password = "2OOvQ0aED4";      
+$database = "if0_39634442_ecommerce"; // Remplace XXX par le vrai suffixe de ta base
 
-$conn = new mysqli($host, $user, $password, $database);
+$connection = mysqli_connect($host, $user, $password, $database);
+
 
 // Vérifier la connexion
 if ($conn->connect_error) {

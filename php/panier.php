@@ -34,10 +34,10 @@ if (isset($_POST['reset_panier'])) {
 
 
 // Connexion à la base de données via MySQLi
-$host = "localhost"; // Remplace par ton hôte MySQL
-$user = "cvgmfvga_commerce";      // Remplace par ton nom d'utilisateur MySQL
-$password = "Sio2LesGoat";      // Remplace par ton mot de passe MySQL
-$database = "cvgmfvga_site_e_commerce"; // Remplace par le nom de ta base de données
+$host = "sql204.infinityfree.com";     
+$user = "if0_39634442";      
+$password = "2OOvQ0aED4";      
+$database = "if0_39634442_ecommerce"; // Remplace XXX par le vrai suffixe de ta base
 
 // Vérifier si l'utilisateur est connecté
 if (isset($_SESSION['email'])) {
